@@ -1,0 +1,6 @@
+Fastest route takes 25 minute(s).
+Route Instructions
+------------------
+1. Walk from "Origin Point" to "Solar Transit Corridor Station 6" for 6.59 minutes.
+2. Take the shuttle from "Solar Transit Corridor Station 6" to "Solar Transit Corridor Station 7" for 3.63 minutes.
+3. Walk from "Solar Transit Corridor Station 7" to "Destination Point" for 14.55 minutes.
